@@ -1,0 +1,10 @@
+# OS files
+.DS_Store
+
+# Node
+node_modules/
+
+# Firebase: the deploy cache and the machine-local project binding
+.firebase/
+.firebaserc
+firebase-debug.log
